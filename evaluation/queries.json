@@ -1,0 +1,202 @@
+[
+  {
+    "query_id": "q001",
+    "question": "What revenue and earnings fluctuation risks does Apple describe?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Revenue fluctuation risks are core Risk Factors content — Item 1A explicitly discusses quarterly revenue seasonality and earnings variability"
+  },
+  {
+    "query_id": "q002",
+    "question": "What supply chain and component sourcing risks does Apple disclose?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Supply chain risks including single-source suppliers, component shortages, and manufacturing dependencies are disclosed in Item 1A Risk Factors"
+  },
+  {
+    "query_id": "q003",
+    "question": "What macroeconomic conditions does Apple identify as business risks?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Macroeconomic risk factors — recession, inflation, currency, credit conditions — are in Item 1A"
+  },
+  {
+    "query_id": "q004",
+    "question": "What cybersecurity and data privacy risks are disclosed in Apple's filing?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Data privacy, security breaches, and cybersecurity risks are explicitly discussed in Item 1A"
+  },
+  {
+    "query_id": "q005",
+    "question": "What risks does Apple identify related to its international operations and global expansion?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "International operation risks including geopolitical, trade policy, and foreign regulatory risks are in Item 1A"
+  },
+  {
+    "query_id": "q006",
+    "question": "What legal and regulatory compliance risks does Apple identify in its filing?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Legal proceedings, antitrust scrutiny, app store regulations, and compliance risks are in Item 1A"
+  },
+  {
+    "query_id": "q007",
+    "question": "What technology platform and ecosystem competition risks does Apple describe?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A", "1"],
+    "relevant_chunk_ids": [],
+    "notes": "Technology and platform competition risks span Item 1A (risk section) and Item 1 (business section describing competitive landscape)"
+  },
+  {
+    "query_id": "q008",
+    "question": "What risks does Apple identify related to changes in consumer preferences or product demand?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Consumer demand risks and evolving preferences are discussed in Item 1A Risk Factors"
+  },
+  {
+    "query_id": "q009",
+    "question": "How does Apple describe competition in its product and service markets?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1", "1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Competitive environment description is in Item 1 Business (Competition subsection); competitive risks also appear in Item 1A"
+  },
+  {
+    "query_id": "q010",
+    "question": "What are Apple's primary hardware product categories and services?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1"],
+    "relevant_chunk_ids": [],
+    "notes": "Product and service category descriptions are in Item 1 Business — iPhone, Mac, iPad, Wearables, Services"
+  },
+  {
+    "query_id": "q011",
+    "question": "How does Apple describe its research and development activities and spending?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["1"],
+    "relevant_chunk_ids": [],
+    "notes": "R&D activities are described in Item 1 Business section; R&D expense amounts appear in Item 7 MD&A"
+  },
+  {
+    "query_id": "q012",
+    "question": "How does Apple recognize revenue from product sales and service subscriptions?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["8"],
+    "relevant_chunk_ids": [],
+    "notes": "Revenue recognition policies are in Item 8 Financial Statements — Note 2 (Revenue) describes control transfer timing and service revenue recognition"
+  },
+  {
+    "query_id": "q013",
+    "question": "What were Apple's net income and earnings per share in fiscal year 2023?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["8"],
+    "relevant_chunk_ids": [],
+    "notes": "EPS figures and net income are in Item 8 Financial Statements — both the income statement and the EPS note"
+  },
+  {
+    "query_id": "q014",
+    "question": "How does Apple account for income taxes and what is its effective tax rate?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["8"],
+    "relevant_chunk_ids": [],
+    "notes": "Income tax accounting, deferred tax assets, and effective tax rate reconciliation are in Item 8 Financial Statements — Income Tax note"
+  },
+  {
+    "query_id": "q015",
+    "question": "What commercial paper and term debt obligations does Apple carry?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["8"],
+    "relevant_chunk_ids": [],
+    "notes": "Debt obligations including commercial paper, term notes, and maturity schedule are in Item 8 Financial Statements — Debt note"
+  },
+  {
+    "query_id": "q016",
+    "question": "What does Apple disclose about its share repurchase and dividend program?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["8", "7"],
+    "relevant_chunk_ids": [],
+    "notes": "Share repurchase details are in Item 8 (stockholders equity note) and Item 7 MD&A (capital return discussion)"
+  },
+  {
+    "query_id": "q017",
+    "question": "What revenue trends does management discuss for the Products segment in fiscal 2023?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["7"],
+    "relevant_chunk_ids": [],
+    "notes": "Product revenue discussion including iPhone, Mac, iPad, and Wearables trends are in Item 7 MD&A"
+  },
+  {
+    "query_id": "q018",
+    "question": "How does Apple discuss its operating expenses and cost of sales in fiscal 2023?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["7"],
+    "relevant_chunk_ids": [],
+    "notes": "Operating expense discussion including R&D, SG&A, and gross margin are in Item 7 MD&A"
+  },
+  {
+    "query_id": "q019",
+    "question": "What foreign exchange rate exposures and hedging strategies does Apple describe?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["7A", "1A"],
+    "relevant_chunk_ids": [],
+    "notes": "Foreign currency exposure and hedging instruments are in Item 7A (quantitative disclosures); FX risks also appear in Item 1A"
+  },
+  {
+    "query_id": "q020",
+    "question": "What interest rate risk and sensitivity does Apple disclose in its annual filing?",
+    "ticker": "AAPL",
+    "form_type": "10-K",
+    "fiscal_year": "FY2023",
+    "relevant_items": ["7A"],
+    "relevant_chunk_ids": [],
+    "notes": "Interest rate risk sensitivity and fixed vs floating rate exposure are in Item 7A Quantitative and Qualitative Disclosures About Market Risk"
+  }
+]

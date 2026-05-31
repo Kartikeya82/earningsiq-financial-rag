@@ -1,0 +1,28 @@
+# EarningsIQ Chunking Configuration
+# Defines named chunk configurations for experimentation.
+# active_config sets the pipeline default.
+# Override at runtime with the CHUNK_CONFIG environment variable.
+# Output files are named: chunks_cs{chunk_size}_co{chunk_overlap}.jsonl
+
+active_config: cs800_co100
+
+configs:
+  cs256_co32:
+    chunk_size: 256
+    chunk_overlap: 32
+    separators: ["\n\n", "\n", ". ", " "]
+
+  cs512_co64:
+    chunk_size: 512
+    chunk_overlap: 64
+    separators: ["\n\n", "\n", ". ", " "]
+
+  cs800_co100:
+    chunk_size: 800
+    chunk_overlap: 100
+    separators: ["\n\n", "\n", ". ", " "]
+
+  cs1024_co128:
+    chunk_size: 1024
+    chunk_overlap: 128
+    separators: ["\n\n", "\n", ". ", " "]

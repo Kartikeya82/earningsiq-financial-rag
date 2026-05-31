@@ -1,0 +1,36 @@
+# SEC filing acquisition
+sec-edgar-downloader
+
+# HTML extraction
+beautifulsoup4
+lxml
+
+# PDF extraction
+pdfplumber
+PyMuPDF
+
+# Chunking
+langchain-text-splitters
+
+# Embeddings and indexing
+sentence-transformers
+chromadb
+
+# Configuration
+pyyaml
+python-dotenv
+
+# Answer generation
+anthropic
+
+# Utilities
+tqdm
+
+# Development quality tooling
+ruff
+black
+mypy
+pre-commit
+pytest
+pytest-cov
+types-PyYAML

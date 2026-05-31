@@ -1,0 +1,14 @@
+{
+  "ticker": "AAPL",
+  "cik": "0000320193",
+  "company_name": "Apple Inc.",
+  "form_type": "10-K",
+  "fiscal_year": "FY2023",
+  "date_start": "2023-01-01",
+  "date_end": "2023-12-31",
+  "accession_number": "0000320193-23-000106",
+  "primary_document": "primary.html",
+  "document_extension": ".html",
+  "downloaded_at": "2026-05-30T11:57:43.739760+00:00",
+  "source": "sec-edgar-downloader"
+}
